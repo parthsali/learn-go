@@ -1,0 +1,2 @@
+Hello, golang!
+This is new text.
